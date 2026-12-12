@@ -1,0 +1,19 @@
+## Tools for reviewing code and documentation
+
+### [RouteDiff for Mermaid](https://github.com/gal111111/mermaid-route-diff)
+
+Can a new express lane skip order review? Compare two flowcharts, follow the highlighted route, then click **Try a fix** to send express orders through review. The demo runs in your browser.
+
+[**Try the order example**](https://gal111111.github.io/mermaid-route-diff/#order-en) · [**中文演示**](https://gal111111.github.io/mermaid-route-diff/#order-zh) · [Download for offline use](https://github.com/gal111111/mermaid-route-diff/releases/latest)
+
+[![An express route reaches Pack and Ship without Review.](https://raw.githubusercontent.com/gal111111/mermaid-route-diff/v0.2.0/docs/route-check.png)](https://gal111111.github.io/mermaid-route-diff/#order-en)
+
+**再试一个例子**　[只加一条箭头](https://gal111111.github.io/mermaid-route-diff/#shortcut-zh)，看看原本必经的哪两个步骤现在可以跳过。点击任一步骤，就能看到对应的路线。
+
+### More projects
+
+| Project | What you can try |
+| --- | --- |
+| [Prompt Budget](https://github.com/gal111111/files-to-prompt-budget) | Select whole files that fit a token limit before a code review. A fork of [files-to-prompt](https://github.com/simonw/files-to-prompt). |
+| [Bilingual document search](https://github.com/gal111111/study-abroad-rag-assistant) | [Search the sample documents](https://gal111111.github.io/study-abroad-rag-assistant/) for 奖学金 and find a source written with 獎學金. |
+| [HK Factor Lab](https://github.com/gal111111/hk-factor-lab) | Compare a low-volatility portfolio with a sector-matched baseline using synthetic data. |
