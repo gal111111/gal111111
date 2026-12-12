@@ -4,9 +4,11 @@
 
 Can a new express lane skip order review? Compare two flowcharts, follow the highlighted route, then click **Try a fix** to send express orders through review. The demo runs in your browser.
 
-[**Try the order example**](https://gal111111.github.io/mermaid-route-diff/#order-en) · [**中文演示**](https://gal111111.github.io/mermaid-route-diff/#order-zh) · [Download for offline use](https://github.com/gal111111/mermaid-route-diff/releases/latest)
+[**Try the order example**](https://gal111111.github.io/mermaid-route-diff/#order-en) · [**中文演示**](https://gal111111.github.io/mermaid-route-diff/#order-zh) · [Check a pull request](https://github.com/gal111111/mermaid-route-diff/blob/main/docs/pull-requests.md) · [Offline HTML](https://github.com/gal111111/mermaid-route-diff/releases/latest/download/RouteDiff.html)
 
-[![An express route reaches Pack and Ship without Review.](https://raw.githubusercontent.com/gal111111/mermaid-route-diff/v0.2.0/docs/route-check.png)](https://gal111111.github.io/mermaid-route-diff/#order-en)
+[![An express route reaches Pack and Ship without Review.](https://raw.githubusercontent.com/gal111111/mermaid-route-diff/5caac167d41a5bae6d30f55e19567e4bee5cadb9/docs/demo.gif)](https://gal111111.github.io/mermaid-route-diff/#order-en)
+
+[14-second walkthrough](https://gal111111.github.io/mermaid-route-diff/guide/) · [中文图文教程](https://gal111111.github.io/mermaid-route-diff/zh/) · [Source and examples](https://github.com/gal111111/mermaid-route-diff)
 
 **再试一个例子**　[只加一条箭头](https://gal111111.github.io/mermaid-route-diff/#shortcut-zh)，看看原本必经的哪两个步骤现在可以跳过。点击任一步骤，就能看到对应的路线。
 
