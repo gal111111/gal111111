@@ -12,6 +12,10 @@ Can a new express lane skip order review? Compare two flowcharts, follow the hig
 
 **再试一个例子**　[只加一条箭头](https://gal111111.github.io/mermaid-route-diff/#shortcut-zh)，看看原本必经的哪两个步骤现在可以跳过。点击任一步骤，就能看到对应的路线。
 
+### Which routes did this edit break?
+
+Redirect one arrow after Tests. Four pairs of nodes lose their connection and two gain one. [Trace the six changes](https://gal111111.github.io/mermaid-route-diff/#impact-en) · [中文交互示例](https://gal111111.github.io/mermaid-route-diff/#impact-zh) · [Run it on a pull request](https://github.com/gal111111/mermaid-route-diff/blob/v0.4.0/docs/cli.md#compare-all-shared-endpoints)
+
 ### More projects
 
 | Project | What you can try |
